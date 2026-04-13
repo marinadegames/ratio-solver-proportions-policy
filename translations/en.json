@@ -1,0 +1,64 @@
+{
+  "code": "en",
+  "title": "Privacy Policy - Ratio Solver: Proportions",
+  "htmlLang": "en",
+  "h1": "Privacy Policy",
+  "meta": {
+    "brand": "Ratio Solver: Proportions",
+    "updatedLabel": "Last updated:",
+    "updatedDate": "2026-04-13"
+  },
+  "intro": "Ratio Solver: Proportions is an ad-supported mobile app for solving proportion tasks. This Privacy Policy explains what information may be collected, how it is used, and how it may be shared when you use the app.",
+  "sections": [
+    {
+      "h2": "Information Collection and Use",
+      "paragraphs": [
+        "We use a limited set of data to provide and improve the app, including advertising and technical diagnostics."
+      ],
+      "list": [
+        "Advertising and ad performance data processed via Yandex Mobile Ads",
+        "Technical device and app interaction data (for example device model, OS version, language, and advertising identifiers when consented)",
+        "Local settings and user data stored on your device"
+      ]
+    },
+    {
+      "h2": "Third-Party Services",
+      "paragraphs": [
+        "The app may use third-party services with their own privacy policies:"
+      ],
+      "list": [
+        {
+          "href": "https://yandex.com/legal/confidential/",
+          "text": "Yandex Privacy Policy"
+        },
+        {
+          "href": "https://yandex.com/legal/mobileads_sdk_agreement/",
+          "text": "Yandex Mobile Ads SDK"
+        },
+        "Apple App Store"
+      ]
+    },
+    {
+      "h2": "Log Data",
+      "paragraphs": [
+        "In case of app errors or diagnostics, technical log data may be collected, such as device model, operating system version, device language, generalized IP data, and event timestamps."
+      ]
+    },
+    {
+      "h2": "Children's Privacy",
+      "paragraphs": [
+        "The app is not intended to intentionally collect personal data from children. If you are a parent or guardian and believe your child has shared personal information with us, contact us and we will review and delete relevant data when applicable."
+      ]
+    },
+    {
+      "h2": "Changes to This Privacy Policy",
+      "paragraphs": [
+        "We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised last-updated date."
+      ]
+    }
+  ],
+  "contact": {
+    "before": "If you have any questions or suggestions regarding this Privacy Policy, contact us at",
+    "email": "marinadevibe@gmail.com"
+  }
+}
